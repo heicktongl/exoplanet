@@ -1,0 +1,5 @@
+{
+  "name": "Planet3D Exoplanet Explorer",
+  "description": "An immersive 3D exoplanet discovery engine using React, Three.js, and Gemini AI to generate detailed planetary profiles and fluid animations.",
+  "requestFramePermissions": []
+}
